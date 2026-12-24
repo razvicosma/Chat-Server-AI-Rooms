@@ -1,0 +1,10 @@
+*.class
+*.tok
+src/bin/
+src/.env
+src/server/users.txt
+*.jks
+*.cer
+.idea/
+.vscode/
+.DS_Store
